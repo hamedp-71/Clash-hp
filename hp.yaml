@@ -399,27 +399,24 @@ proxy-groups:
   - name: "🚀 انتخاب خودکار (بهترین)"
     type: url-test
     url: "http://www.gstatic.com/generate_204"
-    interval: 60
+    interval: 120
+    timeout: 5000
+    max-failed-times: 2
     tolerance: 50
+    lazy: false
     proxies:
       - "hamedvpns-1-ipv4"
       - "hamedvpns-2-ipv4"
       - "hamedvpns-3-ipv4"
       - "hamedvpns-4-ipv4"
-      - "hamedvpns-1-ipv6"
-      - "hamedvpns-2-ipv6"
       - "hamedvpns-5-ipv4"
       - "hamedvpns-6-ipv4"
       - "hamedvpns-7-ipv4"
       - "hamedvpns-8-ipv4"
-      - "hamedvpns-3-ipv6"
-      - "hamedvpns-4-ipv6"
       - "hamedvpns-9-ipv4"
       - "hamedvpns-10-ipv4"
       - "hamedvpns-11-ipv4"
       - "hamedvpns-12-ipv4"
-      - "hamedvpns-5-ipv6"
-      - "hamedvpns-6-ipv6"
 
 rule-providers:
   ir:
