@@ -172,7 +172,7 @@ proxies:
       mode: auto
     client-fingerprint: chrome
 
-    - name: Hamedvpns-13
+  - name: Hamedvpns-13
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
