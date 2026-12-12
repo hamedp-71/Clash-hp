@@ -52,7 +52,7 @@ dns:
     - speedtest.cros.wr.pvp.net
 
 proxies:
-- name: Hamedvpns-9
+  - name: Hamedvpns-9
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
