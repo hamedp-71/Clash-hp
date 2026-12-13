@@ -452,26 +452,6 @@ proxy-groups:
     include-all: true
     proxies:
       - "🚀 انتخاب خودکار (بهترین)"
-      - Hamedvpns-1
-      - Hamedvpns-1 · IPv6
-      - Hamedvpns-2
-      - Hamedvpns-2 · IPv6
-      - Hamedvpns-3
-      - Hamedvpns-4
-      - Hamedvpns-5
-      - Hamedvpns-6
-      - Hamedvpns-9
-      - Hamedvpns-10
-      - Hamedvpns-11
-      - Hamedvpns-12
-      - Hamedvpns-ipv6-5
-      - Hamedvpns-ipv6-6
-      - Hamedvpns-13
-      - Hamedvpns-14
-      - Hamedvpns-15
-      - Hamedvpns-16
-      - Hamedvpns-ipv6-7
-      - Hamedvpns-ipv6-8
 
   - name: "🚀 انتخاب خودکار (بهترین)"
     type: url-test
@@ -482,27 +462,6 @@ proxy-groups:
     tolerance: 50
     lazy: true
     include-all: true
-    proxies:
-      - Hamedvpns-1
-      - Hamedvpns-1 · IPv6
-      - Hamedvpns-2
-      - Hamedvpns-2 · IPv6
-      - Hamedvpns-3
-      - Hamedvpns-4
-      - Hamedvpns-5
-      - Hamedvpns-6
-      - Hamedvpns-9
-      - Hamedvpns-10
-      - Hamedvpns-11
-      - Hamedvpns-12
-      - Hamedvpns-ipv6-5
-      - Hamedvpns-ipv6-6
-      - Hamedvpns-13
-      - Hamedvpns-14
-      - Hamedvpns-15
-      - Hamedvpns-16
-      - Hamedvpns-ipv6-7
-      - Hamedvpns-ipv6-8
 
 rule-providers:
   ir:
