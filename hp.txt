@@ -448,13 +448,8 @@ proxies:
 
 proxy-groups:
   - name: "🌐 گلوبال"
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-    timeout: 5000
-    max-failed-times: 2
-    tolerance: 50
-    lazy: false
     type: select
+    include-all: true
     proxies:
       - "🚀 انتخاب خودکار (بهترین)"
       - Hamedvpns-1
@@ -480,6 +475,13 @@ proxy-groups:
 
   - name: "🚀 انتخاب خودکار (بهترین)"
     type: url-test
+    url: "https://www.gstatic.com/generate_204"
+    interval: 300
+    timeout: 5000
+    max-failed-times: 2
+    tolerance: 50
+    lazy: true
+    include-all: true
     proxies:
       - Hamedvpns-1
       - Hamedvpns-1 · IPv6
