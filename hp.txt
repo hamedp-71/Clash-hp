@@ -22,6 +22,7 @@ dns:
     - "*.lan"
     - stun.*.*.*
     - stun.*.*
+    - chatgpt.com
     - time.windows.com
     - time.nist.gov
     - time.apple.com
