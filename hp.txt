@@ -52,6 +52,159 @@ dns:
     - speedtest.cros.wr.pvp.net
 
 proxies:
+  - name: hamedvpns-1
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 056b4954-b723-4332-b752-c02dc755d197
+    packet-encoding: xudp
+    tls: true
+    servername: www.gr-cdn.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.gr-cdn.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: hamedvpns-1 · IPv6
+    type: vless
+    server: 2a03:90c0:162:1::455
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 056b4954-b723-4332-b752-c02dc755d197
+    packet-encoding: xudp
+    tls: true
+    servername: www.gr-cdn.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.gr-cdn.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: hamedvpns-2
+    type: vless
+    server: coughed-gongs.freevideochats.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 056b4954-b723-4332-b752-c02dc755d197
+    packet-encoding: xudp
+    tls: true
+    servername: rss.worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: rss.worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+  - name: hamedvpns-2 · IPv6
+    type: vless
+    server: 2a03:90c0:32:1::20
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 056b4954-b723-4332-b752-c02dc755d197
+    packet-encoding: xudp
+    tls: true
+    servername: rss.worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: rss.worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+  - name: hamedvpns-3
+    type: vless
+    server: 87.120.106.147
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 056b4954-b723-4332-b752-c02dc755d197
+    packet-encoding: xudp
+    tls: true
+    servername: www.gr-cdn.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: www.gr-cdn.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: hamedvpns-4
+    type: vless
+    server: 5.8.93.203
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 056b4954-b723-4332-b752-c02dc755d197
+    packet-encoding: xudp
+    tls: true
+    servername: rss.worldoftanks.eu
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: rss.worldoftanks.eu
+      mode: auto
+    client-fingerprint: chrome
+  - name: "hamedvpns-5
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 056b4954-b723-4332-b752-c02dc755d197
+    packet-encoding: xudp
+    tls: true
+    servername: game.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: game.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+  - name: hamedvpns-6
+    type: vless
+    server: homestead-walloping.sports-streams.org
+    port: 443
+    network: xhttp
+    udp: true
+    uuid: 056b4954-b723-4332-b752-c02dc755d197
+    packet-encoding: xudp
+    tls: true
+    servername: rss.worldoftanks.com
+    reality-opts:
+      public-key: iQCvXMQZR-eT2MVmXP7c99cvcle22mVWuKem_345BWM
+      short-id: ""
+      support-x25519mlkem768: true
+    xhttp-opts:
+      path: /
+      host: rss.worldoftanks.com
+      mode: auto
+    client-fingerprint: chrome
+
   - name: Hamedvpns-9
     type: vless
     server: homestead-walloping.sports-streams.org
@@ -303,6 +456,14 @@ proxy-groups:
     type: select
     proxies:
       - "🚀 انتخاب خودکار (بهترین)"
+      - Hamedvpns-1
+      - hamedvpns-1 · IPv6
+      - Hamedvpns-2
+      - hamedvpns-2 · IPv6
+      - Hamedvpns-3
+      - Hamedvpns-4
+      - Hamedvpns-5
+      - Hamedvpns-6
       - Hamedvpns-9
       - Hamedvpns-10
       - Hamedvpns-11
@@ -319,6 +480,14 @@ proxy-groups:
   - name: "🚀 انتخاب خودکار (بهترین)"
     type: url-test
     proxies:
+      - Hamedvpns-1
+      - hamedvpns-1 · IPv6
+      - Hamedvpns-2
+      - hamedvpns-2 · IPv6
+      - Hamedvpns-3
+      - Hamedvpns-4
+      - Hamedvpns-5
+      - Hamedvpns-6
       - Hamedvpns-9
       - Hamedvpns-10
       - Hamedvpns-11
