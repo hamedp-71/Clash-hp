@@ -52,7 +52,7 @@ dns:
     - speedtest.cros.wr.pvp.net
 
 proxies:
-  - name: hamedvpns-1
+  - name: Hamedvpns-1
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
@@ -71,7 +71,7 @@ proxies:
       host: www.gr-cdn.com
       mode: auto
     client-fingerprint: chrome
-  - name: hamedvpns-1 · IPv6
+  - name: Hamedvpns-1 · IPv6
     type: vless
     server: 2a03:90c0:162:1::455
     port: 443
@@ -90,7 +90,7 @@ proxies:
       host: www.gr-cdn.com
       mode: auto
     client-fingerprint: chrome
-  - name: hamedvpns-2
+  - name: Hamedvpns-2
     type: vless
     server: coughed-gongs.freevideochats.org
     port: 443
@@ -109,7 +109,7 @@ proxies:
       host: rss.worldoftanks.eu
       mode: auto
     client-fingerprint: chrome
-  - name: hamedvpns-2 · IPv6
+  - name: Hamedvpns-2 · IPv6
     type: vless
     server: 2a03:90c0:32:1::20
     port: 443
@@ -128,7 +128,7 @@ proxies:
       host: rss.worldoftanks.eu
       mode: auto
     client-fingerprint: chrome
-  - name: hamedvpns-3
+  - name: Hamedvpns-3
     type: vless
     server: 87.120.106.147
     port: 443
@@ -147,7 +147,7 @@ proxies:
       host: www.gr-cdn.com
       mode: auto
     client-fingerprint: chrome
-  - name: hamedvpns-4
+  - name: Hamedvpns-4
     type: vless
     server: 5.8.93.203
     port: 443
@@ -166,7 +166,7 @@ proxies:
       host: rss.worldoftanks.eu
       mode: auto
     client-fingerprint: chrome
-  - name: hamedvpns-5
+  - name: Hamedvpns-5
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
@@ -185,7 +185,7 @@ proxies:
       host: game.worldoftanks.com
       mode: auto
     client-fingerprint: chrome
-  - name: hamedvpns-6
+  - name: Hamedvpns-6
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
@@ -457,9 +457,9 @@ proxy-groups:
     proxies:
       - "🚀 انتخاب خودکار (بهترین)"
       - Hamedvpns-1
-      - hamedvpns-1 · IPv6
+      - Hamedvpns-1 · IPv6
       - Hamedvpns-2
-      - hamedvpns-2 · IPv6
+      - Hamedvpns-2 · IPv6
       - Hamedvpns-3
       - Hamedvpns-4
       - Hamedvpns-5
@@ -481,9 +481,9 @@ proxy-groups:
     type: url-test
     proxies:
       - Hamedvpns-1
-      - hamedvpns-1 · IPv6
+      - Hamedvpns-1 · IPv6
       - Hamedvpns-2
-      - hamedvpns-2 · IPv6
+      - Hamedvpns-2 · IPv6
       - Hamedvpns-3
       - Hamedvpns-4
       - Hamedvpns-5
