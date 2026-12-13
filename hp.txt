@@ -166,7 +166,7 @@ proxies:
       host: rss.worldoftanks.eu
       mode: auto
     client-fingerprint: chrome
-  - name: "hamedvpns-5
+  - name: hamedvpns-5
     type: vless
     server: homestead-walloping.sports-streams.org
     port: 443
